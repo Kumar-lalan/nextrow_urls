@@ -1,0 +1,137 @@
+# Docs by NextRow
+
+## Company
+- [Home](https://www.nextrow.com/): Official homepage of NextRow Digital.
+- [Contact Us](https://www.nextrow.com/contact-us): Page to reach out to NextRow for inquiries or support.
+- [Privacy Policy](https://www.nextrow.com/privacy-policy): NextRow's privacy practices and policy details.
+- [Partners](https://www.nextrow.com/partners): Information about NextRow’s partner ecosystem.
+
+## Services
+
+###Adobe Marketo Services
+- [Adobe Marketo Consulting Solutions](https://www.nextrow.com/adobe-marketo-consulting-solutions): Consulting services for Adobe Marketo marketing automation.
+- [Adobe Marketo Lead Scoring Qualification](https://www.nextrow.com/adobe-experience-cloud/adobe-marketo-consulting-solutions/marketo-lead-scoring-qualification): Service to qualify leads using Marketo scoring strategies.
+- [Adobe Marketo Lead Nurturing](https://www.nextrow.com/adobe-experience-cloud/adobe-marketo-consulting-solutions/marketo-lead-nurturing): Service for nurturing leads using Marketo workflows.
+- [Adobe Marketo Campaign Execution](https://www.nextrow.com/adobe-experience-cloud/adobe-marketo-consulting-solutions/marketo-campaign-execution): Campaign execution services in Marketo.
+- [Adobe Marketo Optimization](https://www.nextrow.com/adobe-experience-cloud/adobe-marketo-consulting-solutions/marketo-optimization): Optimizing marketing automation with Marketo.
+- [Adobe Marketo Creative Services](https://www.nextrow.com/adobe-experience-cloud/adobe-marketo-consulting-solutions/marketo-creative-services): Creative content services for Marketo campaigns.
+- [Adobe Marketo Implementation](https://www.nextrow.com/adobe-experience-cloud/adobe-marketo-consulting-solutions/marketo-implementation): Implementation of Marketo for marketing automation.
+
+###Adobe Experience Manager (AEM) services
+-[Adobe Experience Manager](https://www.nextrow.com/adobe-experience-cloud/adobe-experience-manager): Services for Adobe Experience Manager implementations and management.
+- [AEM Managed Services](https://www.nextrow.com/adobe-experience-cloud/adobe-experience-manager/aem-managed-services): Managed services for AEM instances.
+- [AEM Implementation Consulting](https://www.nextrow.com/adobe-experience-cloud/adobe-experience-manager/aem-implementation-consulting): Consulting services for implementing AEM.
+- [AEM Integrations](https://www.nextrow.com/adobe-experience-manager/aem-integrations): Integration services for AEM with other systems.
+- [AEM Content Authoring](https://www.nextrow.com/adobe-experience-cloud/adobe-experience-manager/aem-content-authoring): Content authoring services in Adobe Experience Manager.
+
+### Adobe Experience Cloud & Platform services
+- [Adobe Target](https://www.nextrow.com/adobe-experience-cloud/adobe-target): Personalization and A/B testing solutions.
+- [Adobe Analytics](https://www.nextrow.com/adobe-experience-cloud/adobe-analytics): Analytics services for Adobe platforms.
+- [Adobe Workfront](https://www.nextrow.com/adobe-experience-cloud/adobe-workfront): Work management and marketing operations solutions.
+- [Adobe Real-Time CDP](https://www.nextrow.com/adobe-experience-platform/adobe-realtime-cdp): Real-time customer data platform services.
+- [Adobe Journey Optimizer](https://www.nextrow.com/adobe-experience-platform/adobe-journey-optimizer): Services for Adobe Journey Optimizer.
+
+### Magento (Adobe Commerce) services
+- [Magento Services](https://www.nextrow.com/adobe-experience-cloud/magento-services): eCommerce and Magento platform services.
+- [Magento Training](https://www.nextrow.com/adobe-experience-cloud/magento-services/magento-training): Training programs for Magento platform users.
+
+### AI Services
+- [AI Services](https://www.nextrow.com/ai-services): AI-powered digital transformation services.
+- [Agentic AI](https://www.nextrow.com/ai-services/agentic-ai): Enterprise-scale AI automation solutions.
+
+
+### Marketing & Customer Experience services
+- [Unified Customer Experience](https://www.nextrow.com/unified-customer-experience): Services to unify customer engagement across channels.
+- [B2B Marketing](https://www.nextrow.com/b2b-marketing): Marketing services tailored for B2B organizations.
+- [Martech Services](https://www.nextrow.com/martech-services): Marketing technology services for automation and optimization.
+
+
+### Enterprise & Security services
+- [Cyber Security](https://www.nextrow.com/cyber-security): Cybersecurity consulting and managed services.
+- [Workday Services](https://www.nextrow.com/workday-services): Solutions for Workday integrations.
+
+### Cloud Services
+- [Cloud Services](https://www.nextrow.com/cloud-services): Cloud adoption, migration, and managed cloud services.
+- [Azure Cloud Services]https://www.nextrow.com/cloud-services/azure: Azure cloud services
+- [Aws Cloud Services]https://www.nextrow.com/cloud-services/aws: Aws cloud services
+
+## Blog / Resources
+- [Blog](https://www.nextrow.com/blog): Articles on digital marketing, Adobe tools, AI, and analytics.
+
+### Selected Blog Posts
+- [Adobe Target Basics and Beyond](https://www.nextrow.com/blog/adobe-target/basics-and-beyond): Introductory and advanced concepts in Adobe Target.
+- [Adobe Target Personalization at Scale](https://www.nextrow.com/blog/adobe-target/adobe-target-personalization-at-scale-powered-by-ai): Using AI for personalized customer experiences.
+- [5 Top Reasons to Migrate to Real-Time Adobe CDP](https://www.nextrow.com/blog/adobe-target/5-top-reasons-why-you-should-migrate-to-real-time-adobe-cdp): Why adopting Adobe Real-Time Customer Data Platform benefits marketers.
+- [ChatGPT Insights: Future AI Marketing](https://www.nextrow.com/blog/marketing-automation/chatgpt-insights-future-ai-powered-digital-marketing): AI-driven insights in modern marketing.
+- [Modern Marketing Analytics for Modern Marketers](https://www.nextrow.com/blog/adobe-experience-platform/modern-marketing-analytics-and-metrics-for-modern-marketers): Guide on marketing analytics frameworks.
+- [CJA Positioning Key Use Cases](https://www.nextrow.com/blog/adobe-analytics/cja-positioning-key-use-cases): Key applications for Adobe Customer Journey Analytics.
+- [Content Supply Chain Blueprint](https://www.nextrow.com/blog/content-supply-chain/modern-content-supply-chain-blueprint): Strategies for modern content management.
+- [Adobe DTM to Launch Migration](https://www.nextrow.com/blog/adobe-analytics/adobe-dtm-to-adobe-launch-migration-4-step-process): Steps to migrate Adobe DTM setups to Adobe Launch.
+- [Digital Asset Management vs CMS](https://www.nextrow.com/blog/digital-assets/digital-asset-management-vs-content-management-system): Comparing DAM and CMS platforms.
+- [AI Experimentation](https://www.nextrow.com/blog/artificial-intelligence/ai-experimentation): Exploring AI experiments in business applications.
+- [Ecommerce During COVID-19](https://www.nextrow.com/blog/ecommerce/the-role-of-ecommerce-during-covid-19-and-beyond): Trends in ecommerce during the pandemic.
+- [Adobe Analytics Migration Considerations](https://www.nextrow.com/blog/adobe-analytics/adobe-analytics-to-customer-journey-analytics-migration-considerations): Guide for migrating analytics setups.
+- [Take Your Email Marketing to Next Level](https://www.nextrow.com/blog/adobe-campaign/take-your-email-marketing-to-next-level-with-adobe-campaign): Improving email campaigns with Adobe Campaign.
+- [Become a Marketing Technology Expert](https://www.nextrow.com/blog/marketing-automation/become-a-marketing-technology-expert): Guide to mastering marketing technology.
+- [Improve Conversion Rate with Magento PWA](https://www.nextrow.com/blog/marketing-automation/improve-your-conversion-rate-with-magento-pwa): Strategies to enhance conversion via Magento PWA.
+- [Modern CX in FinTech](https://www.nextrow.com/blog/adobe-experience-platform/how-is-aep-transforming-cx-in-fintech-industry): How Adobe Experience Platform enhances customer experience in finance.
+- [Agentic AI Enterprise Scale](https://www.nextrow.com/blog/artificial-intelligence/agentic-ai-enterprise-scale): AI at enterprise level for business automation.
+- [Adobe Summit Insights 2023](https://www.nextrow.com/blog/adobe-summit/insights-from-adobe-summit-2023-driving-experience-led-growth): Key takeaways from Adobe Summit 2023.
+- [Why Attend Adobe Summit](https://www.nextrow.com/blog/adobe-summit/why-attend-adobe-summit): Reasons to attend Adobe Summit events.
+- [Key Takeaways Adobe Summit 2019](https://www.nextrow.com/blog/adobe-summit/key-takeaways-of-adobe-summit-2019): Summary of Adobe Summit 2019 insights.
+- [Magento 2.4.2 Ecommerce Approach](https://www.nextrow.com/blog/marketing-automation/magento-2-4-2-a-contemporary-approach-for-ecommerce-business): Modern strategies for Magento ecommerce businesses.
+- [How Marketo Smart Campaigns Help](https://www.nextrow.com/blog/marketo/how-do-marketo-smart-campaigns-help-marketers): Using Marketo Smart Campaigns effectively.
+- [10 B2B Hacks for Optimizing Marketo](https://www.nextrow.com/blog/marketo/10-b2b-hacks-for-optimizing-your-marketo-instance-in-2025): Tips for improving Marketo marketing performance.
+- [Unlock Business Potential with Workfront Optimization](https://www.nextrow.com/blog/marketo/unlock-your-business-potential-how-adobe-workfront-optimization-drives-success): Using Adobe Workfront to maximize marketing ROI.
+- [Stride Toward Better Digital Maturity](https://www.nextrow.com/blog/rt-cdp/stride-toward-better-digital-maturity-with-adobe-rt-cdps-use-cases): Digital maturity using Adobe Real-Time CDP.
+- [A Comprehensive Migration Guide](https://www.nextrow.com/blog/rt-cdp/a-comprehensive-migration-guide-adobe-audience-manager-to-adobe-real-time-cdp): Migration from Adobe Audience Manager to Real-Time CDP.
+- [Workday Journey Towards Interoperability](https://www.nextrow.com/blog/workday/workday-journey-towards-interoperability): Insights into Workday system integration.
+- [First-Party vs Third-Party Cookies](https://www.nextrow.com/blog/adobe-experience-platform/first-party-cookie-vs-third-party): Cookie management strategies in Adobe Analytics.
+- [ABCs of Adobe WebSDK](https://www.nextrow.com/blog/adobe-experience-platform/the-abcs-of-adobe-experience-platform-websdk): Guide to Adobe WebSDK implementation.
+
+### Blog Categories
+- [Adobe Experience Manager](https://www.nextrow.com/blog/category/adobe-experience-manager): Articles related to Adobe Experience Manager best practices.
+- [Adobe Experience Platform](https://www.nextrow.com/blog/category/adobe-experience-platform): Blog posts on Adobe Experience Platform updates and strategies.
+- [Adobe Analytics](https://www.nextrow.com/blog/category/adobe-analytics): Insights and tips for Adobe Analytics implementations.
+- [Adobe Campaign](https://www.nextrow.com/blog/category/adobe-campaign): Guides on Adobe Campaign for email and marketing automation.
+- [Adobe Workfront](https://www.nextrow.com/blog/category/adobe-workfront): Articles on Adobe Workfront optimization.
+- [Marketing Automation](https://www.nextrow.com/blog/category/marketing-automation): Marketing automation strategies and techniques.
+- [Marketo](https://www.nextrow.com/blog/category/marketo): Marketo tips, tutorials, and best practices.
+- [RT CDP](https://www.nextrow.com/blog/category/rt-cdp): Real-time customer data platform insights.
+- [Salesforce](https://www.nextrow.com/blog/category/salesforce): Salesforce integration and marketing insights.
+- [Workday](https://www.nextrow.com/blog/category/workday): Workday system integration and adoption.
+- [Customer Journey Analytics](https://www.nextrow.com/blog/category/customer-journey-analytics): Analytics to optimize customer journeys.
+- [AJO](https://www.nextrow.com/blog/category/ajo): Adobe Journey Optimizer-related blog posts.
+- [Content Supply Chain](https://www.nextrow.com/blog/category/content-supply-chain): Managing content supply and delivery efficiently.
+- [Adobe Launch](https://www.nextrow.com/blog/category/adobe-launch): Adobe Launch configuration and tips.
+- [Magento](https://www.nextrow.com/blog/category/magento): Magento ecommerce implementation and optimization.
+- [Marketing Analytics](https://www.nextrow.com/blog/category/marketing-analytics): Insights on measuring marketing performance.
+- [Martech](https://www.nextrow.com/blog/category/martech): Marketing technology strategies and tools.
+- [Artificial Intelligence](https://www.nextrow.com/blog/category/artificial-intelligence): AI adoption in marketing and analytics.
+- [Adobe Summit](https://www.nextrow.com/blog/category/adobe-summit): Coverage and takeaways from Adobe Summit events.
+
+### Other Blog Posts
+- [Modern Content Supply Chain Blueprint](https://www.nextrow.com/blog/content-supply-chain/modern-content-supply-chain-blueprint): Strategies for effective content management.
+- [Crypto Support in AEM Part 2](https://www.nextrow.com/blog/adobe-experience-manager/crypto-support-in-aem-part-2): Using cryptography in Adobe Experience Manager.
+- [Adaptive Forms to Know Customers](https://www.nextrow.com/blog/adobe-experience-manager/adaptive-forms-a-powerful-way-to-know-your-customers-how): Using adaptive forms to capture customer data.
+- [Go Live Phase AEM as Cloud Service](https://www.nextrow.com/blog/adobe-experience-manager/go-live-phase-aem-as-cloud-service-aemaacs): Best practices for AEM cloud go-live.
+- [Make List View as Default View in AEM Assets](https://www.nextrow.com/blog/adobe-experience-manager/make-list-view-as-default-view-in-aem-assets): Configuring default list view in AEM Assets.
+- [Vanity URLs in AEM Part 2](https://www.nextrow.com/blog/adobe-experience-manager/vanity-urls-in-aem-part-2): Managing vanity URLs in AEM.
+- [AEM as Cloud Service Migration Readiness](https://www.nextrow.com/blog/adobe-experience-manager/aem-as-cloud-service-migration-readiness): Preparing for migration to AEM Cloud Service.
+- [Migration Planning and Setup AEMAACS](https://www.nextrow.com/blog/adobe-experience-manager/migration-planning-and-setup-aem-as-a-cloud-service-aemaacs): Detailed AEM migration planning guide.
+- [Implementing AEM as Cloud Service AEMAACS](https://www.nextrow.com/blog/adobe-experience-manager/implementing-aem-as-cloud-service-aemaacs): Step-by-step AEM cloud service implementation.
+- [AEM Edge Delivery Publishing Bottleneck](https://www.nextrow.com/blog/adobe-experience-manager/aem-edge-delivery-publishing-bottleneck): Solving publishing bottlenecks in AEM.
+- [Adobe Experience Cloud Benefits](https://www.nextrow.com/blog/adobe-experience-cloud/adobe-experience-cloud-benefits): Advantages of Adobe Experience Cloud.
+- [Adobe Experience Cloud Platform Empowers and Creates Experience Business](https://www.nextrow.com/blog/adobe-experience-cloud/adobe-experience-cloud-platform-empowers-and-creates-experience-business): How Adobe Experience Cloud drives business experiences.
+- [How Marketo Fits into Adobe Experience Cloud](https://www.nextrow.com/blog/adobe-experience-cloud/how-marketo-fits-into-the-adobe-experience-cloud): Understanding Marketo's role in Adobe Experience Cloud.
+- [The Definitive Guide to First-Party Cookies in Adobe Analytics](https://www.nextrow.com/blog/adobe-experience-platform/the-definitive-guide-to-first-party-cookies-in-adobe-analytics): Guide on cookie management in Adobe Analytics.
+- [Third-Party Cookies: Why CNAME in Adobe Analytics](https://www.nextrow.com/blog/adobe-analytics/third-party-cookies-why-cname-in-adobe-analytics): Using CNAME for third-party cookie management.
+- [Next-Gen Mobile App Analytics](https://www.nextrow.com/blog/adobe-analytics/next-gen-mobile-app-analytics): Analytics for mobile applications.
+- [Adobe Acquires Magento Experience Cloud](https://www.nextrow.com/blog/adobe-experience-cloud/adobe-acquires-magento-experience-cloud-will-soon-see-native-commerce-capabilities): Overview of Adobe’s acquisition of Magento Experience Cloud.
+
+
+## Products / Tools
+- [Quip MLR](https://landing.nextrow.com/quipmlr): Landing page for Quip MLR tool.
+- [AEM Cloud Kickstart](https://landing.nextrow.com/aemcloud-kickstart): Quick start service for AEM Cloud.
+- [Adobe CJA Kickstart](https://landing.nextrow.com/adobe-cja-kickstart): Kickstart program for Adobe Customer Journey Analytics.
+- [QuipTag](https://www.nextrow.com/quiptag): Tool landing page for QuipTag product.
